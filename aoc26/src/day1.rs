@@ -1,6 +1,5 @@
 use anyhow::Result;
 use counter::Counter;
-use std::i32;
 
 pub fn part1(input: &str) -> Result<String> {
     let result = input
