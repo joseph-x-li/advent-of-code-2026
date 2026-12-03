@@ -1,6 +1,5 @@
 mod day1;
 mod day2;
-mod util;
 use anyhow::{Context, Result, bail};
 
 fn get_input(day: u32) -> Result<String> {
