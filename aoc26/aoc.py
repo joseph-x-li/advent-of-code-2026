@@ -27,35 +27,13 @@ leap_matrix = [
 ]
 
 
-# with open("test.txt", 'r') as f:
-#   waypoints = f.read()
-#   curr_location = "r"
-#   dist = 0
-#   for waypoint in waypoints:
-#     dist += leap_matrix[lookup[curr_location]][lookup[waypoint]]
-#     curr_location = waypoint
-
-#   print(dist)
-
-counts = {
-  'r': 0,
-  'o': 0,
-  'y': 0,
-  'g': 0,
-  'b': 0,
-  'v': 0,
-}
-
-
 def solve(waypoints):
   curr_location = "r"
   dist = 0
   for waypoint in waypoints:
     dist += leap_matrix[lookup[curr_location]][lookup[waypoint]]
     curr_location = waypoint
-
   return dist
-
 
 
 
