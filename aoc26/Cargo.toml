@@ -6,4 +6,5 @@ edition = "2024"
 [dependencies]
 anyhow = "1.0.105"
 counter = "0.7.1"
+euclid = "0.22.14"
 itertools = "0.15.0"

@@ -1,8 +1,5 @@
-use anyhow::{Result, bail};
-use std::{
-  collections::{HashMap, HashSet},
-  fmt::format,
-};
+use anyhow::Result;
+use std::collections::{HashMap, HashSet};
 
 #[derive(Clone)]
 struct Grid {
